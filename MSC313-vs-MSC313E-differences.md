@@ -1,0 +1,2 @@
+- The MSC313 doesn't have the PWM registers at 0x1f003400
+- The MSC313 can't run at 1ghz.
